@@ -1,67 +1,4 @@
 import os
-import requests
-
-from datetime import datetime
-from time import sleep
-
-try:
-    from colorama import Fore, Style, init
-except:
-    os.system('pip install colorama')
-    from colorama import Fore, Style, init
-
-init(autoreset=True)
-
-def clear():
-    os.system('cls' if os.name == 'nt' else 'clear')
-
-clear()
-print(f"{Fore.CYAN}{Style.BRIGHT}🪐 NOBITA PAID ACCESS SYSTEM\n")
-
-ID = input(f"{Fore.YELLOW}Enter your Telegram User ID: {Fore.RESET}").strip()
-
-try:
-    response = requests.get("https://raw.githubusercontent.com/Inder8989/Paid.user/main/P.users")
-    response.raise_for_status()
-    valid_lines = response.text.splitlines()
-except requests.RequestException:
-    print(f"{Fore.RED}⚠️ Failed to check access. Check your internet connection.")
-    os._exit(1)
-
-access_granted = False
-
-for line in valid_lines:
-    try:
-        user_id_part, date_part = line.split(',', 1)
-        user_id_part = user_id_part.strip()
-        date_time_str = date_part.strip()  # e.g., '2025-08-11 : 22:22'
-
-        if ID == user_id_part:
-            expiry_datetime = datetime.strptime(date_time_str, "%Y-%m-%d : %H:%M")
-            current_datetime = datetime.now()
-
-            if current_datetime <= expiry_datetime:
-                print(f"{Fore.GREEN}✅ Access Granted! Welcome Premium User ✨")
-                access_granted = True
-            else:
-                print(f"{Fore.RED}❌ Your subscription expired on {expiry_datetime.strftime('%Y-%m-%d %H:%M')}.")
-            break
-    except Exception as e:
-        pass  # silently skip any error
-
-if not access_granted:
-    print(f"{Fore.RED}❌ Access Denied. Contact @nobitapy for paid access.")
-    sleep(2)
-    os._exit(0)
-
-print(f"{Fore.CYAN}\n🚀 Loading your premium tool... Please wait.\n")
-sleep(1)
-
-# ========================
-# YOUR PAID TOOL BELOW
-# ========================
-print(f"{Fore.GREEN}✨ Paid tool is now running. Enjoy!")
-import os
 import random
 from random import choice
 from threading import Thread, Lock 
@@ -294,4 +231,4 @@ TOOL BY @SambhavSahani
 
 if __name__ == "__main__":
     main()
-    
+	
