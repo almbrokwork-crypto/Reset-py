@@ -35,7 +35,7 @@ def banner():
 	WDEH = render('{PRINCE}', colors=['red', 'white'], align='center')
 	print(f'''{J}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 	Permanent Reset Tool
- {N}DEV / @SambhavSahani{J}{J}| {N}PROGRAMMER /SAMBHAV
+ {N}DEV / @Mistermagician{J}{J}| {N}PROGRAMMER /MAGICIAN
 {J}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 
 ''')
 banner()
@@ -43,9 +43,9 @@ banner()
 
 COLOR_COMBOS=[['green','yellow'],['magenta','red'],['blue','cyan'],['white','gray'],['red','magenta'],['yellow','green']]
 sambhav_colors,qe_colors=random.sample(COLOR_COMBOS,2)
-SAMBHAV=render('SAMBHAV',colors=sambhav_colors,align='center',font='block',background='black')
-QE=render('Telegram: @SambhavSahani | \nThis Tool can Bypass all instagram securities and ip problems',colors=qe_colors,align='right',font='console',background='black')
-print(SAMBHAV)
+MAGICIAN=render('Magician',colors=sambhav_colors,align='center',font='block',background='black')
+QE=render('Telegram: @Mistermagician | \nThis Tool can Bypass all instagram securities and ip problems',colors=qe_colors,align='right',font='console',background='black')
+print(MAGICIAN)
 print(QE)
 
 
@@ -201,13 +201,13 @@ def main():
                                     	    	new_password = result.get("password")
                                     	    	username = id_user(user_id)
                                     	    	msg = f'''
-≿━━━━༺SAMBHAV MADE A RESET༻━━━━≾
+≿━━━━༺MAGICIAN MADE A RESET༻━━━━≾
 ⌦ [ info rest ] 
 
 Your new Password: {new_password}
 
-≿━━━━༺HAIL SAMBHAV༻━━━━≾
-TOOL BY @SambhavSahani
+≿━━━━༺HAIL MAGICIAN༻━━━━≾
+TOOL BY @Mistermagician
 '''
                                     	    	print(msg)                                    	    	
                                     	    	
